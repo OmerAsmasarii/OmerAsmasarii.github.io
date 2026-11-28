@@ -1,0 +1,182 @@
+/* Guess the Cup — the game's "Candy bright" palette (GuessTheCup/Theme/CandyColors.swift).
+   No web fonts, no scripts, no cookies: system fonts only. */
+:root {
+  --stage: #1a6fe0;          /* the app's blue background */
+  --stage-deep: #0b2e7d;     /* the hidden box */
+  --on-stage: #ffffff;
+  --on-stage-soft: #e3eeff;
+  --card: #ffffff;
+  --card-text: #10295c;      /* navy text on white cards */
+  --card-text-soft: #33507f;
+  --card-fill: #e4edfb;      /* light blue fill inside cards */
+  --accent: #ffd21f;         /* candy yellow */
+  --accent-shadow: #e08a00;
+  --accent-ink: #3a2a00;
+  --link: #1559c2;
+  --radius: 22px;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--stage);
+  color: var(--card-text);
+  font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.wrap {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 28px 18px 48px;
+}
+
+header.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.brand {
+  color: var(--accent);
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+nav a {
+  color: var(--on-stage);
+  font-weight: 700;
+  text-decoration: none;
+  margin-left: 16px;
+  font-size: 15px;
+}
+nav a:hover, nav a:focus-visible { text-decoration: underline; }
+nav a[aria-current="page"] { color: var(--accent); }
+
+h1 {
+  color: var(--on-stage);
+  font-size: clamp(30px, 7vw, 40px);
+  line-height: 1.15;
+  font-weight: 900;
+  margin: 0 0 6px;
+}
+
+.lead {
+  color: var(--on-stage-soft);
+  margin: 0 0 22px;
+  font-size: 18px;
+}
+
+.card {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 22px 22px 8px;
+  margin-bottom: 16px;
+  box-shadow: 0 6px 0 rgba(11, 46, 125, 0.35);
+}
+
+.card h2 {
+  margin: 0 0 10px;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.card h3 {
+  margin: 18px 0 6px;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.card p, .card ul { margin: 0 0 14px; }
+.card ul { padding-left: 22px; }
+.card li { margin-bottom: 6px; }
+
+.soft { color: var(--card-text-soft); }
+
+a { color: var(--link); }
+
+.box {
+  background: var(--card-fill);
+  border-radius: 14px;
+  padding: 12px 14px;
+  margin: 0 0 14px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 14px;
+  font-size: 15px;
+}
+th, td {
+  text-align: left;
+  vertical-align: top;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--card-fill);
+}
+th {
+  background: var(--card-fill);
+  font-weight: 800;
+}
+th:first-child { border-radius: 10px 0 0 10px; }
+th:last-child { border-radius: 0 10px 10px 0; }
+
+.button {
+  display: inline-block;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 800;
+  text-decoration: none;
+  padding: 13px 22px;
+  border-radius: 999px;
+  box-shadow: 0 4px 0 var(--accent-shadow);
+  margin: 4px 8px 14px 0;
+}
+.button:active { transform: translateY(2px); box-shadow: 0 2px 0 var(--accent-shadow); }
+.button.secondary { background: var(--card-fill); color: var(--card-text); box-shadow: 0 4px 0 #c9d8f0; }
+
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 22px;
+}
+.hero img {
+  width: 96px;
+  height: 96px;
+  border-radius: 22px;
+  box-shadow: 0 6px 0 rgba(11, 46, 125, 0.35);
+  flex: none;
+}
+
+.check {
+  background: #fff3c4;
+  color: var(--accent-ink);
+  border-radius: 8px;
+  padding: 1px 6px;
+  font-weight: 700;
+}
+
+footer {
+  color: var(--on-stage-soft);
+  font-size: 14px;
+  margin-top: 26px;
+  text-align: center;
+}
+footer a { color: var(--on-stage); }
+
+@media (max-width: 420px) {
+  body { font-size: 16px; }
+  .card { padding: 18px 16px 6px; }
+  nav a { margin-left: 12px; }
+  .hero img { width: 72px; height: 72px; border-radius: 17px; }
+  table { font-size: 14px; }
+  th, td { padding: 6px 6px; }
+}

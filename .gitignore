@@ -1,0 +1,19 @@
+# macOS and editor leftovers
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+*.swp
+*~
+.vscode/
+.idea/
+
+# Never publish keys, account files or local notes
+.env
+*.env
+*.key
+*.pem
+*.p12
+*.p8
+*.mobileprovision
+*.local.*
