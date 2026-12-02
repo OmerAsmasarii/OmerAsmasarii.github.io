@@ -20,16 +20,16 @@
 
     <main>
       <h1>Privacy Policy</h1>
-      <p class="lead">Last updated: December 1, 2026 · Guess the Cup for iPhone, version 1.0 and later</p>
+      <p class="lead">Last updated: December 2, 2026 · Guess the Cup for iPhone, version 1.0 and later</p>
 
       <section class="card">
         <h2>The short version</h2>
         <ul>
           <li>There is no account. We never ask for your name, email or password.</li>
-          <li>Your progress, coins and items stay on your iPhone. Your daily puzzle points are also kept in your own iCloud.</li>
+          <li>Your progress stays on your iPhone. Your coins, jokers and items, and your daily puzzle points, are also kept in your own iCloud, so they come back on a new phone or after reinstalling.</li>
           <li>We use Google Firebase to see how the game is played and to fix crashes. This data is not linked to your name or Apple ID.</li>
           <li>The game has optional video ads from Unity Ads: you choose when to watch one, for coins or an extra chance. Unity collects some device and ad data to show them (see Ads below).</li>
-          <li>This version has no in-app purchases.</li>
+          <li>You can buy coin packs and a starter bundle. Apple handles the payment through the App Store: we never see your name, card or payment details.</li>
           <li>Duels with other players use Apple's Game Center: your opponent sees your Game Center name and picture (see Game Center below).</li>
           <li>We don't use the advertising identifier (IDFA), we don't ask for tracking permission, and we don't sell your data.</li>
         </ul>
@@ -51,7 +51,7 @@
         <p>The game saves these on your iPhone only:</p>
         <ul>
           <li>progress: levels won, stars, unlocked worlds, attempts, endless mode records;</li>
-          <li>coins, jokers and the cups, tables and scenes you own or use;</li>
+          <li>coins, jokers and the cups, tables and scenes you own or use (also in your own iCloud, see below);</li>
           <li>daily puzzle history, unlocked past puzzles, streak and weekly mission;</li>
           <li>how many free-coin ads you have watched today;</li>
           <li>settings: sound, music, vibration, language, time mode, liar score, color-blind mode;</li>
@@ -62,14 +62,24 @@
 
       <section class="card">
         <h2>iCloud</h2>
-        <p>Your daily puzzle points (for each day: points, swaps and time) are also saved in your own iCloud account (iCloud key-value storage), so your other Apple devices can add them up. Only you can reach this data; we can't see it. Deleting the app doesn't remove it from iCloud: it comes back if you install the game again with the same Apple ID.</p>
+        <p>Your daily puzzle points (for each day: points, swaps and time) are also saved in your own iCloud account (iCloud key-value storage), so your other Apple devices can add them up.</p>
+        <p>Your wallet is saved there too: your coins and jokers (as the coins and jokers each installation of the game has added and used), the cups, tables and scenes you own, and the App Store purchases already given to you (so a purchase is never given twice). Your devices with the same Apple ID share one wallet, and it comes back on a new phone or after reinstalling the game.</p>
+        <p>Only you can reach this data; we can't see it. Deleting the app doesn't remove it from iCloud: it comes back if you install the game again with the same Apple ID. Without an iCloud account it simply stays on your iPhone.</p>
+      </section>
+
+      <section class="card">
+        <h2>In-app purchases</h2>
+        <p>The game sells coin packs and a starter bundle (coins, jokers and a cup style) that you can buy once: the game remembers that you bought it in your wallet (on your iPhone and in your own iCloud) and doesn't offer it again. You buy them through Apple's App Store with your Apple ID. Apple handles the payment and the receipt: we never see your name, email, card or other payment details. Apple tells the game which product was bought and confirms the purchase; the game checks that confirmation and then gives you what you bought. Purchases already given are noted in your wallet (on your iPhone and in your own iCloud), so nothing is given twice.</p>
+        <p>Refunds are handled by Apple, not by us: you can ask for one at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. A refunded purchase is not given again. All products are consumables on the App Store, so there is nothing permanent for Apple to restore: Settings › Restore purchases delivers a purchase that was paid but never reached the game, and loads your wallet from your iCloud again (coins, jokers, items, and that you've bought the starter bundle). Nothing you already got is given twice.</p>
+        <p>Apple's handling of payments is covered by <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
       </section>
 
       <section class="card">
         <h2>Game Center</h2>
         <p>If you are signed in to Game Center, the game sends your daily puzzle results to its leaderboards: your swaps and time for the day's puzzle, and your weekly, monthly and all-time points. Other players see these next to your Game Center name. The leaderboard screen in the game shows names and scores that Game Center gives us; we don't store them.</p>
         <h3>Duel</h3>
-        <p>Duel mode uses Apple's Game Center. In a duel, you and your opponent see each other's Game Center name and profile picture. Match data (the cup order, the swaps made and whose turn it is) is stored by Apple on Game Center's servers and is covered by Apple's privacy policy. We do not keep this information on our own servers, and we never send your Game Center ID, name or picture to our analytics services. If you don't want to play duels with other people, you can play against the bot or sign out of Game Center.</p>
+        <p>Duel mode uses Apple's Game Center. In a duel, you and your opponent see each other's Game Center name and profile picture. Match data (the cup order, each turn's checked cup order and its number of cups in the right place, and whose turn it is) is stored by Apple on Game Center's servers and is covered by Apple's privacy policy. We do not keep this information on our own servers, and we never send your Game Center ID, name or picture to our analytics services. If you don't want to play duels with other people, you can play against the bot or sign out of Game Center.</p>
+        <p>Friends list (optional): to invite a friend, the Duel screen can show your Game Center friends. iOS asks you once before Game Center gives the game this list, and you can say no (Game Center's own invite screen still works). The list is used only to show your friends and send the invitation you choose. It is shown on your screen only: it isn't saved and isn't sent to us or to our analytics services. "Add a friend" opens Game Center's own friend request screen.</p>
         <p>Game Center is run by Apple under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. You can play without signing in.</p>
       </section>
 
@@ -88,7 +98,7 @@
 
       <section class="card">
         <h2>How the game is played (Firebase Analytics)</h2>
-        <p>The app sends usage events, for example: a level started, won, lost or left; moves, time and stars; jokers used; coins earned and spent; when an ad was offered and whether it was watched; screens opened; tutorial steps; the Shop and Coins screens; and whether you allowed duel notifications. It also sends the game's language, the furthest level reached and the install type (App Store or TestFlight). It never sends one event per swap.</p>
+        <p>The app sends usage events, for example: a level started, won, lost or left; moves, time and stars; jokers used; coins earned and spent; when an ad was offered and whether it was watched; screens opened; tutorial steps; the Shop and Coins screens; duels started and finished (the result and how many checks it took), giving up, declining an invitation, and opening the friends list or Game Center's "Add a friend" screen; whether you allowed duel notifications; and coin purchases: which pack or bundle was shown and bought, and whether a purchase went through, was cancelled, is waiting for approval or failed (no payment details). Firebase may also record App Store purchases by itself (the product, its price and currency), never your payment details. It also sends the game's language, the furthest level reached and the install type (App Store or TestFlight). It never sends one event per swap.</p>
         <p>To know the install type, the app asks the App Store at launch whether it was installed from the App Store or from TestFlight (Apple's signed install record). Only that answer is used.</p>
         <p>Firebase adds: device information (model, iOS version, app version, language), a random app instance ID created by Firebase (not your name or Apple ID), and your approximate location (country, region, city) worked out from your IP address.</p>
         <p class="soft">Why: to understand how people play and to make the game better: difficulty, balance, bugs.</p>
@@ -117,8 +127,9 @@
             <tr><td>Google Firebase Crashlytics</td><td>Crash reports</td><td>Crash details, device info, random installation ID</td></tr>
             <tr><td>Google Firebase Remote Config</td><td>Game settings</td><td>Random installation ID</td></tr>
             <tr><td>Apple App Store</td><td>Install type</td><td>Handled by Apple</td></tr>
-            <tr><td>Apple Game Center</td><td>Leaderboards and duels</td><td>Daily results and points; duel match data (cup order, swaps, whose turn it is)</td></tr>
-            <tr><td>Apple iCloud</td><td>Daily points on your devices</td><td>Your daily points, to your own iCloud</td></tr>
+            <tr><td>Apple Game Center</td><td>Leaderboards and duels</td><td>Daily results and points; duel match data (cup order, checks, whose turn it is); your friends list, only if you allow it, shown on screen and not saved</td></tr>
+            <tr><td>Apple App Store</td><td>In-app purchases</td><td>The purchase (handled by Apple; we get only which product and Apple's confirmation)</td></tr>
+            <tr><td>Apple iCloud</td><td>Daily points and wallet on your devices</td><td>Your daily points, coins, jokers, items and purchases given, to your own iCloud</td></tr>
           </tbody>
         </table>
         <p>Every connection is encrypted (HTTPS).</p>
@@ -127,6 +138,7 @@
       <section class="card">
         <h2>Permissions</h2>
         <p>The game asks for no camera, photos, microphone, contacts, location or tracking permission. Signing in to Game Center is Apple's own screen and is optional.</p>
+        <p>Game Center friends list is optional. iOS asks only when you open Friends on the Duel screen; the game uses the list only to show your friends there so you can invite one, and never saves or sends it. You can change this at any time in your iPhone's Settings › Game Center.</p>
         <p>Notifications are optional. The game asks only in a duel, and uses them only to tell you when it's your turn. Game Center sends them; we don't collect a notification token or keep anything about notifications on our servers. You can turn them off at any time in your iPhone's Settings › Notifications › Guess the Cup.</p>
       </section>
 
@@ -146,6 +158,7 @@
         <h3>Data not linked to you (Firebase)</h3>
         <ul>
           <li>Identifiers: Device ID (the random app instance ID)</li>
+          <li>Purchases: Purchase History (which coin pack, how the purchase ended)</li>
           <li>Usage Data: Product Interaction</li>
           <li>Location: Coarse Location (from the IP address)</li>
           <li>Diagnostics: Crash Data, Performance Data, Other Diagnostic Data</li>
@@ -176,7 +189,7 @@
       <section class="card">
         <h2>Why we use data, and on what basis</h2>
         <ul>
-          <li><strong>To run the game you asked for</strong> (contract): saving your progress, giving you the reward for an ad you watched, Game Center and iCloud features.</li>
+          <li><strong>To run the game you asked for</strong> (contract): saving your progress, giving you the reward for an ad you watched and what you bought, Game Center and iCloud features.</li>
           <li><strong>Legitimate interest</strong>: analytics and crash reports to keep the game working and make it better, game settings from Remote Config, showing non-personalized ads that keep the game free, answering support emails, hosting this website.</li>
           <li><strong>Consent</strong>: personalized ads in the EU, the UK and Switzerland, only if you agree in Unity's consent message. You can withdraw it at any time with the information button in an ad.</li>
         </ul>
@@ -189,7 +202,8 @@
           <li>Crash reports: up to 90 days.</li>
           <li>Ad data: kept by Unity under the Unity Privacy Policy.</li>
           <li>Duel match data: kept by Apple in Game Center, under Apple's Privacy Policy.</li>
-          <li>Data on your device: until you delete the app. Daily points in iCloud: until you remove them from your iCloud.</li>
+          <li>Game Center friends list: not kept at all (shown on screen only, while the friends list is open).</li>
+          <li>Data on your device: until you delete the app. Daily points and your wallet in iCloud: until you remove them from your iCloud (iPhone Settings › your name › iCloud › Manage storage).</li>
           <li>Support emails: until your question is answered, and no longer than needed.</li>
         </ul>
       </section>
@@ -222,7 +236,7 @@
 
       <section class="card">
         <h2>Changes</h2>
-        <p>If this policy changes, for example when in-app purchases are added, we'll publish the new version on this page and change the "Last updated" date at the top.</p>
+        <p>If this policy changes, we'll publish the new version on this page and change the "Last updated" date at the top.</p>
       </section>
 
       <section class="card">
