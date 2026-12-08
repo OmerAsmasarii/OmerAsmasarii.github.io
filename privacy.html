@@ -20,17 +20,18 @@
 
     <main>
       <h1>Privacy Policy</h1>
-      <p class="lead">Last updated: December 2, 2026 · Guess the Cup for iPhone, version 1.0 and later</p>
+      <p class="lead">Last updated: December 9, 2026 · Guess the Cup for iPhone, version 1.0 and later</p>
 
       <section class="card">
         <h2>The short version</h2>
         <ul>
-          <li>There is no account. We never ask for your name, email or password.</li>
+          <li>There is no account for the game itself. We never ask for your name, email or password. If you want to add friends in Duel, you choose a username and the game gives you a friend code; this small profile is kept on Google Firebase (see Duel friends below). You can delete it at any time in Settings.</li>
           <li>Your progress stays on your iPhone. Your coins, jokers and items, and your daily puzzle points, are also kept in your own iCloud, so they come back on a new phone or after reinstalling.</li>
           <li>We use Google Firebase to see how the game is played and to fix crashes. This data is not linked to your name or Apple ID.</li>
-          <li>The game has optional video ads from Unity Ads: you choose when to watch one, for coins or an extra chance. Unity collects some device and ad data to show them (see Ads below).</li>
+          <li>In the EU, the UK and Switzerland the game asks you first, when you open it for the first time: personalized ads and analytics only if you agree. You can say no under "Manage options" ("Reject all" or the switches), and change your choice at any time in Settings › Privacy options.</li>
+          <li>The game has video ads from Unity Ads: optional rewarded videos you choose to watch, and sometimes a short full-screen ad between map levels (never during a level). Unity collects some device and ad data to show them (see Ads below).</li>
           <li>You can buy coin packs and a starter bundle. Apple handles the payment through the App Store: we never see your name, card or payment details.</li>
-          <li>Duels with other players use Apple's Game Center: your opponent sees your Game Center name and picture (see Game Center below).</li>
+          <li>Duels with other players use Apple's Game Center: your opponent sees your Game Center name and picture. Friends, invitations and duel results are kept on Google Firebase only for players who choose a username (see Duel friends below).</li>
           <li>We don't use the advertising identifier (IDFA), we don't ask for tracking permission, and we don't sell your data.</li>
         </ul>
       </section>
@@ -43,7 +44,8 @@
 
       <section class="card">
         <h2>No account, no sign-up</h2>
-        <p>You can play without creating an account. The game has no login and keeps no profile of you on any server of ours. Game Center is optional.</p>
+        <p>You can play without creating an account, and the game itself has no login. Game Center is optional.</p>
+        <p>Duel friends are optional too. When you choose a username in Duel, the game signs you in to Google Firebase with your Game Center identity (no extra password or email) and makes a small profile (see Duel friends below). If you never choose a username, nothing about you is stored on Firebase.</p>
       </section>
 
       <section class="card">
@@ -55,9 +57,10 @@
           <li>daily puzzle history, unlocked past puzzles, streak and weekly mission;</li>
           <li>how many free-coin ads you have watched today;</li>
           <li>settings: sound, music, vibration, language, time mode, liar score, color-blind mode;</li>
-          <li>a copy of the latest game settings downloaded from our server (see Remote Config below).</li>
+          <li>a copy of the latest game settings downloaded from our server (see Remote Config below);</li>
+          <li>if you use Duel friends: your Firebase sign-in and a few notes that keep it working (for example which notification address was saved last, and duel results until they reach Firebase).</li>
         </ul>
-        <p>None of this is sent to us. It is part of your iPhone backup if you use iCloud Backup or back up to a computer. Deleting the app deletes it.</p>
+        <p>None of this is sent to us, apart from those duel results (see Duel friends below). It is part of your iPhone backup if you use iCloud Backup or back up to a computer. Deleting the app deletes it.</p>
       </section>
 
       <section class="card">
@@ -78,27 +81,54 @@
         <h2>Game Center</h2>
         <p>If you are signed in to Game Center, the game sends your daily puzzle results to its leaderboards: your swaps and time for the day's puzzle, and your weekly, monthly and all-time points. Other players see these next to your Game Center name. The leaderboard screen in the game shows names and scores that Game Center gives us; we don't store them.</p>
         <h3>Duel</h3>
-        <p>Duel mode uses Apple's Game Center. In a duel, you and your opponent see each other's Game Center name and profile picture. Match data (the cup order, each turn's checked cup order and its number of cups in the right place, and whose turn it is) is stored by Apple on Game Center's servers and is covered by Apple's privacy policy. We do not keep this information on our own servers, and we never send your Game Center ID, name or picture to our analytics services. If you don't want to play duels with other people, you can play against the bot or sign out of Game Center.</p>
-        <p>Friends list (optional): to invite a friend, the Duel screen can show your Game Center friends. iOS asks you once before Game Center gives the game this list, and you can say no (Game Center's own invite screen still works). The list is used only to show your friends and send the invitation you choose. It is shown on your screen only: it isn't saved and isn't sent to us or to our analytics services. "Add a friend" opens Game Center's own friend request screen.</p>
+        <p>Duel mode uses Apple's Game Center. In a duel, you and your opponent see each other's Game Center name and profile picture. Match data (the cup order, each turn's checked cup order and its number of cups in the right place, and whose turn it is) is stored by Apple on Game Center's servers and is covered by Apple's privacy policy. We don't keep the cup orders or the turns on our own servers. If you or your opponent use Duel friends, a short result of the duel is kept on Google Firebase (see Duel friends below). We never send your Game Center ID, name or picture to our analytics services. If you don't want to play duels with other people, you can play against the bot or sign out of Game Center.</p>
+        <p>Friends (optional): you can add friends by their username or friend code and invite them to a duel inside the game (see Duel friends below). The game doesn't read your Game Center friends list or your contacts.</p>
         <p>Game Center is run by Apple under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. You can play without signing in.</p>
       </section>
 
       <section class="card">
+        <h2>Duel friends (Google Firebase)</h2>
+        <p>Sign-in: when you save a username, the game signs you in to Firebase Authentication (run by Google) with your Game Center identity. Firebase receives it from Apple: your Game Center player IDs, your Game Center nickname and Apple's signature, which Firebase checks with Apple. Firebase keeps a sign-in record with a random Firebase user ID. We don't receive your Apple ID, email or phone number. If no username gets saved (for example the name is taken and you close the window), the sign-in record is deleted: at once, or, if that doesn't work (for example your iPhone is offline), by our server within two days.</p>
+        <p>If you choose a username, these are kept on Google Firebase (Cloud Firestore, run by Google), linked to your Firebase user ID:</p>
+        <ul>
+          <li>your profile: username, friend code, your Game Center nickname (the name shown in Game Center; it is your real name only if you set it that way in Game Center), the date you created it, and your duel totals (matches, wins, losses);</li>
+          <li>friend requests you send and receive, your friends and your head-to-head score with each friend;</li>
+          <li>players you block;</li>
+          <li>duel invitations: who invited whom, their status and times, and a technical number the game uses to bring the two players into the same Game Center match (never shown);</li>
+          <li>duel results, for duels with friends and with random opponents: the two players, their usernames, the winner, the number of turns, the start and end time, and whether it was a friend's duel;</li>
+          <li>reports you send about a username (who reported whom, when, and the reason you picked).</li>
+        </ul>
+        <p>Who sees what: other players who use Duel friends can find you by your username or friend code and see your username, friend code and duel totals. Only your friends can see your Game Center nickname and your head-to-head score. Invitations and duel results can be read only by the players in them. Reports can't be read by other players.</p>
+        <p class="soft">Why: to let you add friends, invite them and keep your duel scores (app functionality). This data isn't used for ads or analytics and isn't sold.</p>
+        <p>Where and how long: the data is stored by Google in the European Union (Firestore location eur3; the notification server runs in Belgium, europe-west1). It's kept until you delete your account. Reports are kept for 12 months (see below).</p>
+        <p>Deleting it: Settings › Account › "Delete my account and data" deletes your profile, username and friend code (the name becomes free again), your friendships, friend requests and invitations, the players you blocked and other players' blocks of you, your notification address, and your Firebase sign-in record. In duel results your ID is replaced by "deleted" and your name is removed, so your opponents' scores still add up. Reports you sent or received are kept for 12 months for safety reasons, then deleted, even if the account is deleted. You can also ask us at <a href="mailto:guessthecup.support@gmail.com">guessthecup.support@gmail.com</a>.</p>
+        <p>Duel friends are optional: you can play duels without a username. Google's processing is covered by the <a href="https://firebase.google.com/support/privacy">Firebase privacy and security terms</a>.</p>
+      </section>
+
+      <section class="card">
+        <h2>Notifications</h2>
+        <p>The game can send you a notification when a friend adds you or invites you to a duel. iOS asks for your permission first. The game asks at two moments only: in a duel after your first turn, or when you join a duel you were invited to (so Game Center can tell you when it's your turn), and after you add your first friend or send your first invitation. It never asks when you open the game. Turn-based duel notifications ("your turn") come from Game Center.</p>
+        <p>If you allow notifications and have a username, the game stores a notification address (a push token created by Apple and Google Firebase Cloud Messaging) together with your game language and the platform (iOS) on Firebase, linked to your Firebase user ID, so our server (Firebase Cloud Functions) can send you these notifications in your language. The notification text contains the sender's username. To limit spam, the server counts how many notifications one player sends another per minute and per day; these counters are deleted within 3 days of the last notification.</p>
+        <p>You can turn notifications off in iPhone Settings › Notifications › Guess the Cup; the next time the game is open, it deletes the stored notification address. Deleting your account deletes it too.</p>
+      </section>
+
+      <section class="card">
         <h2>Ads (Unity Ads)</h2>
-        <p>The game only shows rewarded video ads, and only when you choose to watch one: for example for free coins, to double a level's coins, or for an extra chance after a lost level. There are no banners and no ads that interrupt the game.</p>
+        <p>The game shows two kinds of video ads. Rewarded videos play only when you choose to watch one: for example for free coins, to double a level's coins, or for an extra chance after a lost level. Sometimes a short full-screen ad also appears between map levels, after a level ends and you leave its result card: never during a level, never in your first levels, at most once every few levels and a couple of minutes apart, and never in the daily puzzle or duels. There are no banners.</p>
         <p>The ads come from <strong>Unity Ads</strong> (Unity Technologies). When the game asks for an ad and while it plays, the Unity Ads software in the app collects: device information (model, iOS version, language, screen), your IP address and the country worked out from it, device-level IDs created for this app or by Unity (not the advertising identifier, IDFA), how you interact with the ad (shown, watched to the end, tapped) and technical performance data.</p>
         <p>Unity uses this to choose and show the ad, to confirm that you watched it so the game can give you the reward, to limit how often you see the same ad, to prevent fraud, and to measure ads. Unity's own use of this data is covered by the <a href="https://unity.com/legal/privacy-policy">Unity Privacy Policy</a>.</p>
         <h3>Your choices</h3>
         <ul>
-          <li>Ads are always optional. You can play the whole game without watching one.</li>
-          <li>In the EU, the UK and Switzerland, Unity asks you the first time an ad appears whether you agree to personalized ads. Until you agree, you only get ads that are not based on your personal profile.</li>
+          <li>Rewarded videos are always optional. You can play the whole game without watching one.</li>
+          <li>In the EU, the UK and Switzerland, the game asks you the first time you open it whether you agree to personalized ads, and passes your answer to Unity. No ads are loaded before you answer. If you say no, you only get ads that are not based on your personal profile. You can change your answer at any time in Settings › Privacy options.</li>
           <li>Everywhere, each Unity ad has an information button. Use it to change your ad choices, opt out of personalized ads, or ask Unity for a copy or deletion of the data it holds about you.</li>
         </ul>
       </section>
 
       <section class="card">
         <h2>How the game is played (Firebase Analytics)</h2>
-        <p>The app sends usage events, for example: a level started, won, lost or left; moves, time and stars; jokers used; coins earned and spent; when an ad was offered and whether it was watched; screens opened; tutorial steps; the Shop and Coins screens; duels started and finished (the result and how many checks it took), giving up, declining an invitation, and opening the friends list or Game Center's "Add a friend" screen; whether you allowed duel notifications; and coin purchases: which pack or bundle was shown and bought, and whether a purchase went through, was cancelled, is waiting for approval or failed (no payment details). Firebase may also record App Store purchases by itself (the product, its price and currency), never your payment details. It also sends the game's language, the furthest level reached and the install type (App Store or TestFlight). It never sends one event per swap.</p>
+        <p>The app sends usage events, for example: a level started, won, lost or left; moves, time and stars; jokers used; coins earned and spent; when an ad was offered or shown and whether it was watched; screens opened; tutorial steps; the Shop and Coins screens; duels started and finished (the result and how many checks it took), giving up and declining an invitation; how the Duel friends features are used (for example that a friend request was sent or an invitation was accepted; never your username, friend code, user ID or Game Center name); whether you allowed notifications, and that a notification was opened; and coin purchases: which pack or bundle was shown and bought, and whether a purchase went through, was cancelled, is waiting for approval or failed (no payment details). Firebase may also record App Store purchases by itself (the product, its price and currency), never your payment details. It also sends the game's language, the furthest level reached and the install type (App Store or TestFlight). It never sends one event per swap.</p>
+        <p>In the EU, the UK and Switzerland, analytics and crash reports are switched on only if you agree on the game's privacy card (or later in Settings › Privacy options); until then, and if you say no, the app sends none. Elsewhere they are on, and you can switch them off in Settings › Privacy options.</p>
         <p>To know the install type, the app asks the App Store at launch whether it was installed from the App Store or from TestFlight (Apple's signed install record). Only that answer is used.</p>
         <p>Firebase adds: device information (model, iOS version, app version, language), a random app instance ID created by Firebase (not your name or Apple ID), and your approximate location (country, region, city) worked out from your IP address.</p>
         <p class="soft">Why: to understand how people play and to make the game better: difficulty, balance, bugs.</p>
@@ -122,12 +152,14 @@
         <table>
           <thead><tr><th>Service</th><th>What for</th><th>What is sent</th></tr></thead>
           <tbody>
-            <tr><td>Unity Ads</td><td>Rewarded video ads</td><td>Device info, IP address, device-level IDs, ad interactions</td></tr>
+            <tr><td>Unity Ads</td><td>Video ads (rewarded, and between map levels)</td><td>Device info, IP address, device-level IDs, ad interactions</td></tr>
             <tr><td>Google Firebase Analytics</td><td>How the game is played</td><td>Game events, device info, random app instance ID</td></tr>
             <tr><td>Google Firebase Crashlytics</td><td>Crash reports</td><td>Crash details, device info, random installation ID</td></tr>
             <tr><td>Google Firebase Remote Config</td><td>Game settings</td><td>Random installation ID</td></tr>
+            <tr><td>Google Firebase Authentication and Cloud Firestore</td><td>Duel friends: profile, friends, invitations, results</td><td>Your Game Center identity for sign-in (player IDs, nickname, Apple's signature); username, friend code, friends, invitations, duel results, blocks and reports</td></tr>
+            <tr><td>Google Firebase Cloud Functions and Cloud Messaging</td><td>Friend and invite notifications</td><td>Push token and game language (stored on Firebase); the notification itself, with the sender's username</td></tr>
             <tr><td>Apple App Store</td><td>Install type</td><td>Handled by Apple</td></tr>
-            <tr><td>Apple Game Center</td><td>Leaderboards and duels</td><td>Daily results and points; duel match data (cup order, checks, whose turn it is); your friends list, only if you allow it, shown on screen and not saved</td></tr>
+            <tr><td>Apple Game Center</td><td>Leaderboards and duels</td><td>Daily results and points; duel match data (cup order, checks, whose turn it is)</td></tr>
             <tr><td>Apple App Store</td><td>In-app purchases</td><td>The purchase (handled by Apple; we get only which product and Apple's confirmation)</td></tr>
             <tr><td>Apple iCloud</td><td>Daily points and wallet on your devices</td><td>Your daily points, coins, jokers, items and purchases given, to your own iCloud</td></tr>
           </tbody>
@@ -138,8 +170,8 @@
       <section class="card">
         <h2>Permissions</h2>
         <p>The game asks for no camera, photos, microphone, contacts, location or tracking permission. Signing in to Game Center is Apple's own screen and is optional.</p>
-        <p>Game Center friends list is optional. iOS asks only when you open Friends on the Duel screen; the game uses the list only to show your friends there so you can invite one, and never saves or sends it. You can change this at any time in your iPhone's Settings › Game Center.</p>
-        <p>Notifications are optional. The game asks only in a duel, and uses them only to tell you when it's your turn. Game Center sends them; we don't collect a notification token or keep anything about notifications on our servers. You can turn them off at any time in your iPhone's Settings › Notifications › Guess the Cup.</p>
+        <p>The game doesn't access your contacts or your Game Center friends list. You add Duel friends inside the game, by username or friend code.</p>
+        <p>Notifications are optional. iOS asks for your permission first; the game asks only in a duel after your first turn or when you join a duel you were invited to, and after you add your first friend or send your first invitation, never when you open the game. Game Center sends the "your turn" notifications. If you allow notifications and have a username, the game keeps a push token on Firebase so our server can send you friend and invite notifications (see Notifications above). If you turn notifications off in your iPhone's Settings › Notifications › Guess the Cup, the game deletes the stored push token the next time it is open.</p>
       </section>
 
       <section class="card">
@@ -155,6 +187,14 @@
           <li>Other Data: Other Data Types</li>
         </ul>
         <p class="soft">Used for third-party advertising, analytics and app functionality.</p>
+        <h3>Data linked to you (Duel friends, Firebase)</h3>
+        <ul>
+          <li>Contact Info: Name (your Game Center nickname)</li>
+          <li>Identifiers: User ID, Device ID (the push token)</li>
+          <li>Usage Data: Gameplay Content</li>
+          <li>Other Data: Other Data Types (your game language)</li>
+        </ul>
+        <p class="soft">Used for app functionality.</p>
         <h3>Data not linked to you (Firebase)</h3>
         <ul>
           <li>Identifiers: Device ID (the random app instance ID)</li>
@@ -179,8 +219,9 @@
       <section class="card">
         <h2>What we don't do</h2>
         <ul>
-          <li>No account, and no name, email, phone number, contacts, photos or precise location collected by the app.</li>
-          <li>No forced ads: every ad is one you chose to watch.</li>
+          <li>No sign-up with name, email or password. If you choose a username for Duel friends, it is kept as described above.</li>
+          <li>No email, phone number, contacts, photos or precise location collected by the app. The only name the game keeps is a Game Center nickname, for Duel friends (see above).</li>
+          <li>No ads during a level: rewarded videos play only when you choose, and a short full-screen ad may appear only between map levels.</li>
           <li>No IDFA: the app doesn't use the advertising identifier and doesn't ask for tracking permission.</li>
           <li>We don't sell your data for money.</li>
         </ul>
@@ -189,9 +230,9 @@
       <section class="card">
         <h2>Why we use data, and on what basis</h2>
         <ul>
-          <li><strong>To run the game you asked for</strong> (contract): saving your progress, giving you the reward for an ad you watched and what you bought, Game Center and iCloud features.</li>
-          <li><strong>Legitimate interest</strong>: analytics and crash reports to keep the game working and make it better, game settings from Remote Config, showing non-personalized ads that keep the game free, answering support emails, hosting this website.</li>
-          <li><strong>Consent</strong>: personalized ads in the EU, the UK and Switzerland, only if you agree in Unity's consent message. You can withdraw it at any time with the information button in an ad.</li>
+          <li><strong>To run the game you asked for</strong> (contract): saving your progress, giving you the reward for an ad you watched and what you bought, Game Center and iCloud features, Duel friends (your profile, friends, invitations and duel results) and friend and invite notifications.</li>
+          <li><strong>Legitimate interest</strong>: analytics and crash reports to keep the game working and make it better (outside the EU, the UK and Switzerland), game settings from Remote Config, showing non-personalized ads that keep the game free, answering support emails, hosting this website, and keeping reports about usernames for 12 months for player safety.</li>
+          <li><strong>Consent</strong>: in the EU, the UK and Switzerland, personalized ads and analytics and crash reports, only if you agree on the game's privacy card. You can withdraw it at any time in Settings › Privacy options (and for ads also with the information button in an ad).</li>
         </ul>
       </section>
 
@@ -202,7 +243,10 @@
           <li>Crash reports: up to 90 days.</li>
           <li>Ad data: kept by Unity under the Unity Privacy Policy.</li>
           <li>Duel match data: kept by Apple in Game Center, under Apple's Privacy Policy.</li>
-          <li>Game Center friends list: not kept at all (shown on screen only, while the friends list is open).</li>
+          <li>Duel friends profile, sign-in record and data: until you delete your account (in duel results your ID and name are then removed).</li>
+          <li>Push token: until you turn notifications off or delete your account.</li>
+          <li>Notification counters: up to 3 days after the last notification.</li>
+          <li>Reports about a username: 12 months.</li>
           <li>Data on your device: until you delete the app. Daily points and your wallet in iCloud: until you remove them from your iCloud (iPhone Settings › your name › iCloud › Manage storage).</li>
           <li>Support emails: until your question is answered, and no longer than needed.</li>
         </ul>
@@ -210,7 +254,7 @@
 
       <section class="card">
         <h2>International transfers</h2>
-        <p>Google, Unity and Apple may process data on servers outside your country, including in the United States, under their own safeguards.</p>
+        <p>Google, Unity and Apple may process data on servers outside your country, including in the United States, under their own safeguards. Duel friends data is stored by Google in the European Union (Firestore location eur3; the notification server runs in europe-west1, Belgium).</p>
       </section>
 
       <section class="card">
@@ -218,6 +262,7 @@
         <p>Depending on where you live (for example the EU, the UK or Türkiye), you can ask us to access, correct or delete your data, to restrict or object to its use, or to get a copy of it. You can also complain to your data protection authority (in Türkiye: the Personal Data Protection Authority, KVKK).</p>
         <h3>Deleting your data</h3>
         <ul>
+          <li>Settings › Account › "Delete my account and data" deletes your Duel friends profile and what is kept with it (see Duel friends above).</li>
           <li>Deleting the app removes everything stored on your device.</li>
           <li>For data held by Unity Ads, use the information button in any ad, or contact Unity as described in its privacy policy.</li>
           <li>For anything else, email <a href="mailto:guessthecup.support@gmail.com">guessthecup.support@gmail.com</a>. Because the analytics data isn't linked to you, we may not be able to find it, but we will help as much as we can.</li>
@@ -226,7 +271,7 @@
 
       <section class="card">
         <h2>United States (CCPA)</h2>
-        <p>We don't sell personal information for money. The categories collected are: device-level and random installation IDs, in-game activity, ad interactions, approximate location from your IP address, and crash diagnostics. Unity Ads may use device and ad data to show and measure ads, which California law can treat as "sharing" for advertising. You can opt out with the information button in any Unity ad, and you can ask us to know or delete your information by email. We won't treat you differently for asking.</p>
+        <p>We don't sell personal information for money. The categories collected are: device-level and random installation IDs, in-game activity, ad interactions, approximate location from your IP address, crash diagnostics, and username, friend code, Game Center nickname, friends and duel results (only if you use Duel friends). Unity Ads may use device and ad data to show and measure ads, which California law can treat as "sharing" for advertising. You can opt out with the information button in any Unity ad, and you can ask us to know or delete your information by email. We won't treat you differently for asking.</p>
       </section>
 
       <section class="card">
